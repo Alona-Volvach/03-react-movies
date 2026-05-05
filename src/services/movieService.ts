@@ -11,7 +11,7 @@ interface MovieResponse {
 
 }
 export async function fetchMovies(query: string): Promise<MovieResponse> {
-  const response = await axios.get<MovieResponse>("/3/search/movie", {
+  const response = await axios.get<MovieResponse>("/search/movie", {
       params: {
           query,
     },
